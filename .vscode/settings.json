@@ -1,0 +1,9 @@
+{
+    "python.defaultInterpreterPath": "/usr/bin/python3",
+    "python.linting.flake8Enabled": true,
+    "python.linting.mypyEnabled": true,
+    "python.formatting.blackPath": "/home/king/.local/bin/black",
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter"
+    }
+}
